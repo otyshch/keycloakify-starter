@@ -7,7 +7,9 @@ export default defineConfig({
     plugins: [
         react(),
         keycloakify({
-            accountThemeImplementation: "none"
+            accountThemeImplementation: "none",
+            themeName: "Enerview",
+            themeVersion: "1.0.0"
         })
     ]
 });

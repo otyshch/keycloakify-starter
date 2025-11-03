@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet');
+
+.kcHeaderWrapperClass {
+    /* NOTE: We would use `body {` if we'd like the font to be applied to everything. */
+    font-family: "Roboto", sans-serif;
+}
+body {
+    font-family: "Roboto", sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #c0bebe;
+
+}
+
+body.kcBodyClass {
+  background: url(./assets/enerview_login_dark.svg) no-repeat center center fixed;
+  background-size: cover;
+}
+
+@media (max-width: 767px) {
+    #kc-header {
+        padding-left: 15px;
+        padding-right: 15px;
+        float: none;
+        text-align: center;
+    }
+}
+
+@media (max-width: 767px) {
+    #kc-header-wrapper {
+        font-size: 16px;
+        font-weight: bold;
+        padding: 60px 0px 20px 0;
+        color: #c0bebe;
+        letter-spacing: 0;
+    }
+}
+
+.card-pf {
+    background-color: transparent;
+    border-color: transparent;
+}
+
+#kc-info-wrapper {
+    background-color: transparent;
+}
