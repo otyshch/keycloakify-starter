@@ -1,0 +1,27 @@
+version: '3.8'
+
+services:
+  keycloak:
+    image: quay.io/keycloak/keycloak:26.1.2
+    command: start-dev
+    environment:
+
+      KC_DB_URL_HOST: host.docker.internal
+      KC_DB_URL_DATABASE: host.docker.internal
+      KC_DB_USERNAME: keycloak
+      KC_DB_PASSWORD: keycloak_password
+      KC_DB_SCHEMA: public
+      KEYCLOAK_ADMIN: admin
+      KEYCLOAK_ADMIN_PASSWORD: admin
+    ports:
+      - "8080:8080"
+      - "9000:9000"
+    volumes:
+      - ./custom/themes:/opt/keycloak/providers  # Mount your custom themes directory
+      - ./custom/plugins:/opt/keycloak/providers  # Mount your custom plugins directory
+
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:9000/health/live"]
+      interval: 10s
+      timeout: 10s
+      retries: 20

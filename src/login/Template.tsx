@@ -8,6 +8,7 @@ import { useInitialize } from "keycloakify/login/Template.useInitialize";
 import type { I18n } from "./i18n";
 import type { KcContext } from "./KcContext";
 import logoUrl from "./assets/enerview_icon.svg";
+import "./main.css";
 
 export default function Template(props: TemplateProps<KcContext, I18n>) {
     const {
