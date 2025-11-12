@@ -4,8 +4,6 @@
 # email/text/event-update_password.ftl
 # === Owned files end =====
 
-/custom
-
 # === @keycloakify/email-native v260007.0.0 ===
 /email/theme.properties
 /email/html/email-test.ftl

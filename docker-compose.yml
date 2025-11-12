@@ -17,8 +17,7 @@ services:
       - "8080:8080"
       - "9000:9000"
     volumes:
-      - ./custom/themes:/opt/keycloak/providers  # Mount your custom themes directory
-      - ./custom/plugins:/opt/keycloak/providers  # Mount your custom plugins directory
+      - ./custom/plugins:/opt/keycloak/providers  # Mount custom themes and plugins directory
 
     healthcheck:
       test: ["CMD", "curl", "-f", "http://localhost:9000/health/live"]
